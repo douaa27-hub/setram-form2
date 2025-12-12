@@ -1,0 +1,138 @@
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", Arial, sans-serif;
+        }
+
+        body {
+            background-color: #7676c2;
+            color: #e5e7eb;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background-color: #373e53;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+            border: 1px solid #2a2b2e;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        header img {
+            height: 50px;
+            filter: brightness(0) invert(1);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: #9ca3af;
+            margin-bottom: 25px;
+        }
+
+        form {
+            display: grid;
+            gap: 20px;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-size: 0.9rem;
+            margin-bottom: 6px;
+            color: #d1d5db;
+        }
+
+        .required {
+            color: #abb9e7;
+        }
+
+        input, select, textarea {
+            padding: 12px;
+            background-color: #bfc9d3;
+            border: 1px solid #3a3b3d;
+            border-radius: 8px;
+            color: #3d3f44;
+            font-size: 0.95rem;
+            transition: 0.2s ease;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #6366f1;
+            outline: none;
+        }
+
+        .photo-box {
+            background-color: #bfc9d3;
+            border: 1px solid #2e2f31;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .photo-box img {
+            width: 350px;
+            border-radius: 8px;
+        }
+
+        .hint {
+            font-size: 0.75rem;
+            color: #9ca3af;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            font-size: 1rem;
+            border: none;
+            background-color: #7476eb;
+            color: rgb(241, 242, 243);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #4f46e5;
+        }
+
+        .contact {
+            margin-top: 20px;
+            font-size: 0.85rem;
+            text-align: center;
+            color: #505359;
+            background-color: #bfc9d3;
+            border-radius: 10px;
+            padding: 12px;
+            border: 1px solid #0f1010;
+        }
+
+    a {
+        color: #121212;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
